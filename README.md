@@ -1,6 +1,24 @@
 # Hi, I'm Yooseok Ko 👋
 
-I run a small photo studio in Goyang, South Korea, and build my own macOS tools to make everyday work faster. The source code for my apps is private. This page shows what they do.
+I run a small photo studio in Goyang, South Korea, and build my own macOS tools to make everyday work faster. Some of them are open source — MirrorQR and Cat Photo Studio — and the rest keep their source private. This page shows what they all do.
+
+---
+
+## MirrorQR — Android phone mirroring on the Mac (macOS, open source)
+
+Puts an Android phone on the Mac the way iPhone Mirroring works on macOS Sequoia — one QR scan for wireless debugging, then a single button.
+
+- One QR code pairs and connects over Wi-Fi: no terminal, no Homebrew, no `adb` commands
+- Mac keyboard types into the phone, with Korean IME and Shift+Space support
+- Drag and drop files straight to the phone's Download folder
+- `adb` and `scrcpy` bundled inside the app, with adb-conflict cleanup and port-change recovery
+- English and Korean UI, in-app updates
+
+macOS 13+ · Swift / SwiftUI · MIT license · v1.2.4
+
+👉 https://github.com/taken470/mirrorqr
+
+<img src="mirrorqr1.png" width="420">
 
 ---
 
